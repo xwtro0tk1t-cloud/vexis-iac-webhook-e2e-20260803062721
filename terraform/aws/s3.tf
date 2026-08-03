@@ -7,5 +7,6 @@ provider "aws" {
 }
 
 resource "aws_s3_bucket" "vexis_e2e" {
-  bucket = "vexis-iac-webhook-e2e-baseline"
+  bucket = "vexis-iac-webhook-e2e-feature"
+  acl    = "public-read"
 }
