@@ -12,3 +12,4 @@ resource "aws_s3_bucket" "vexis_e2e" {
 }
 
 # synchronize update 1
+# synchronize update 2
