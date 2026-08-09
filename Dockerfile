@@ -1,3 +1,4 @@
-FROM alpine:3.18
-RUN adduser -D app
-USER app
+FROM alpine:3.19
+USER root
+RUN apk add --no-cache curl
+CMD ["sleep", "3600"]
